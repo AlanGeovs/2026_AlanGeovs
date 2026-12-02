@@ -24,7 +24,7 @@ async function click(element){assert.ok(element,'Required control exists');await
 async function settle(){await act(async()=>{await new Promise(resolve=>setTimeout(resolve,350))})}
 try{
   await act(async()=>{root.render(createElement(App));await wait()});
-  assert.equal(document.querySelector('.controller-stage').classList.contains('scene-fallback'),true,'Unavailable WebGL keeps the official photo visible');
+  assert.ok(document.querySelector('.hero-backdrop').getAttribute('src').endsWith('alan-dj-park.webp'),'Photographic hero available before interaction');
   await click(document.getElementById('tab-tracks'));await settle();
   assert.equal(document.getElementById('tab-tracks').getAttribute('aria-selected'),'true');
   assert.equal(document.querySelectorAll('.music-row').length,5,'Production selector exposes five recordings');

@@ -10,7 +10,7 @@ export const music = [
 ] as const;
 export type MusicItem = (typeof music)[number];
 export const formats = [
-  {id:'running',label:'Running',number:'01',image:'running-community.webp',alt:'Corredores en una ruta urbana al amanecer',title:'Que la meta se escuche.',text:'Del primer paso al último sprint.',tags:['House','Melodic House','Trance']},
+  {id:'running',label:'Running',number:'01',image:'running-editorial.webp',alt:'Corredores en una ruta urbana al amanecer',title:'Que la meta se escuche.',text:'Del primer paso al último sprint.',tags:['House','Melodic House','Trance']},
   {id:'fitness',label:'Fitness + calistenia',number:'02',image:'fitness-community.webp',alt:'Atletas de calistenia entrenando en un parque',title:'Una repetición más.',text:'Groove para calistenia, fuerza y comunidad.',tags:['Tech House','Minimal','Melodic Techno']},
   {id:'partido',label:'Previas deportivas',number:'03',image:'stadium-community.webp',alt:'Visual conceptual de una afición reunida ante una cabina DJ',title:'El partido empieza afuera.',text:'La afición se enciende antes del silbatazo.',tags:['House','Tech House','Progresión']},
 ] as const;
