@@ -146,6 +146,8 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
 if (Date.now() >= Date.parse('2027-02-01T00:00:00-06:00')) {
   document.querySelector('[data-window]').textContent = 'Agenda de producción';
+  document.querySelectorAll('[data-lanzamiento]').forEach(label => { label.textContent = 'Precio por encargo'; });
+  document.querySelector('[data-faq-price]').textContent = '¿Cuánto cuesta una canción y cómo se aparta el disco?';
   document.querySelector('[data-nav-window]').textContent = 'Reservar producción';
   document.querySelector('[data-timing]').textContent = 'Escríbenos por WhatsApp para confirmar tu fecha de producción antes de reservar.';
 }

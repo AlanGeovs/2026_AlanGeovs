@@ -32,6 +32,29 @@
     queue();
   }
 
+  function musicalParticle(x, y, size, paired, color) {
+    ctx.fillStyle = color;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = Math.max(1.2, size * .11);
+    ctx.beginPath();
+    ctx.arc(x, y, size * .23, 0, 2 * Math.PI);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(x + size * .17, y);
+    ctx.lineTo(x + size * .17, y - size * .85);
+    if (paired) {
+      ctx.lineTo(x + size * .8, y - size);
+      ctx.lineTo(x + size * .8, y - size * .15);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(x + size * .63, y - size * .15, size * .23, 0, 2 * Math.PI);
+      ctx.fill();
+    } else {
+      ctx.lineTo(x + size * .48, y - size * .57);
+      ctx.stroke();
+    }
+  }
+
   function paint(t) {
     ctx.clearRect(0, 0, width, height);
     const px = pointer.x * width, py = pointer.y * height;
@@ -65,6 +88,11 @@
         const push = Math.max(0, 1 - distance / 155) ** 2 * 43;
         x += dx / distance * push;
         y += dy / distance * push;
+      }
+      if (i % 5 === 0) {
+        const ink = left ? 'rgba(10,112,119,.52)' : 'rgba(101,70,153,.48)';
+        musicalParticle(x, y, (width < 650 ? 9 : 12) + particle.r, i % 10 === 0, ink);
+        continue;
       }
       ctx.beginPath();
       ctx.arc(x, y, particle.r, 0, 2 * Math.PI);
