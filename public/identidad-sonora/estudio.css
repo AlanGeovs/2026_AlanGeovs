@@ -278,3 +278,42 @@ details p,.fine,.contact-note{color:#505368}
  .steps li{padding-block:12px}
  .brief form .button{width:100%;justify-content:center}
 }
+
+/* The studio's sound field follows the pointer without intercepting the page. */
+.sound-field{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.stage-content h1 em{display:inline-block;line-height:1.12;padding:0 .07em .025em;margin:0 -.07em;color:#156c72}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+  .stage-content h1 em{background-image:linear-gradient(103deg,#104e66 3%,#08817b 18%,#303f96 35%,#7a3b91 53%,#087975 74%,#104e66 98%);background-size:225% 100%;background-clip:text;-webkit-background-clip:text;color:transparent}
+}
+.stage-content h1{margin-bottom:12px}
+.motion-toggle{position:absolute;bottom:12px;right:var(--gutter);display:grid;place-items:center;width:44px;height:44px;border:0;color:#385355;background:none;cursor:pointer}
+.motion-toggle:before{content:"";width:30px;height:30px;border:1px solid #abc7c2;border-radius:50%;position:absolute}
+.motion-toggle span{height:9px;width:8px;border-inline:2px solid currentColor}
+.motion-toggle[aria-pressed=true] span{width:0;height:0;border:5px solid transparent;border-right:0;border-left:7px solid currentColor;margin-left:2px}
+[data-scroll-text]{translate:0 var(--drift,0px)}
+@media(prefers-reduced-motion:no-preference){
+ .stage-content h1 em{animation:sonora-spectrum 2.45s linear infinite alternate;transform:translate3d(var(--mouse-x,0px),var(--mouse-y,0px),0);transition:transform .19s ease-out}
+ @keyframes sonora-spectrum{from{background-position:0% 50%}to{background-position:100% 50%}}
+ .hero-stage.offscreen .stage-content h1 em{animation-play-state:paused}
+}
+.motion-paused [data-scroll-text]{translate:none}
+.motion-paused *, .motion-paused *:before, .motion-paused *:after{animation-play-state:paused!important}
+.motion-stopped .stage-content h1,.motion-stopped .stage-content h1 em{animation:none!important;transform:none}
+@media(prefers-reduced-motion:reduce){[data-scroll-text]{translate:none}.stage-content h1 em{animation:none;transform:none}}
+@media(forced-colors:active){.stage-content h1 em{color:CanvasText;background:none}}
+.method-example{margin:19px 0 0;padding-left:14px;border-left:2px solid #66aaa5;color:#3a4353;font-size:.92rem;max-width:33em}
+.method-example strong{display:block;font-size:.78rem;color:var(--teal);margin-bottom:4px}
+.booking-grid{align-items:start}
+.purchase-grid{display:grid;gap:12px;margin-top:20px}
+.purchase-option{border:1px solid #cecbd8;border-radius:9px;padding:17px;background:#fffdff}
+.purchase-option.featured{border-color:#9db9b0;background:#f5faf6}
+.purchase-option h3{font-size:1.13rem;line-height:1.2;margin:0}
+.purchase-option .amount{font-weight:620;color:var(--navy);font-size:1.27rem;margin:5px 0 4px}
+.purchase-option p{font-size:.85rem;line-height:1.45;color:#475161}
+.purchase-option .button{margin-top:12px;min-height:44px;width:fit-content}
+.purchase-option .secondary-action{display:inline-flex;align-items:center;min-height:44px;color:var(--teal);font-weight:620;font-size:.85rem;text-decoration:underline;text-underline-offset:3px}
+.purchase-option .purchase-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 15px}
+.booking .cover-block{position:sticky;top:28px}
+.booking-intro .book-body{margin-top:12px}
+.method .steps li{padding-block:13px}
+@media(max-width:760px){.stage-content{padding-bottom:55px}.motion-toggle{right:10px;bottom:1px}.booking .cover-block{position:static}.purchase-option{padding:15px}.stage-price{max-width:34em;margin-inline:auto}}

@@ -4,21 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0B1026">
-  <title>Música original para hoteles, restaurantes, tiendas y marcas | AlanGeovs</title>
-  <meta name="description" content="AlanGeovs compone diez canciones electrónicas exclusivas para tu marca. Colección desde $19,000 MXN. Aparta tu producción con $4,900 MXN.">
+  <title>Música exclusiva a la medida de tu negocio o marca | AlanGeovs</title>
+  <meta name="description" content="Música electrónica original para tu marca. Encarga una canción por $1,900 MXN o aparta tu disco de 15 canciones con $4,900 MXN.">
   <link rel="canonical" href="https://alangeovs.com/identidad-sonora/">
   <link rel="icon" type="image/svg+xml" href="/assets/symbol.svg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="AlanGeovs">
   <meta property="og:title" content="Que tu espacio suene a ti | AlanGeovs">
-  <meta property="og:description" content="Diez canciones exclusivas para tu espacio. Aparta con $4,900 MXN. Colección desde $19,000 MXN.">
+  <meta property="og:description" content="Una canción exclusiva para tu negocio por $1,900 MXN o el apartado de tu disco de 15 canciones por $4,900 MXN.">
   <meta property="og:url" content="https://alangeovs.com/identidad-sonora/">
-  <meta property="og:image" content="https://alangeovs.com/identidad-sonora/coleccion-social.jpg">
-  <meta property="og:image:alt" content="AlanGeovs. Música electrónica exclusiva para tu hotel, restaurante o tienda.">
+  <meta property="og:image" content="https://alangeovs.com/identidad-sonora/coleccion-social-v6.jpg">
+  <meta property="og:image:alt" content="AlanGeovs. Producción de música electrónica exclusiva para tu negocio.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./estudio.css?v=estudio-05">
-  <script src="./estudio.js?v=estudio-05" defer></script>
+  <link rel="stylesheet" href="./estudio.css?v=partitura-06">
+  <script src="./estudio.js?v=partitura-06" defer></script>
+  <script src="./movimiento.js?v=partitura-06" defer></script>
   <noscript><style>#brief-form{display:none}</style></noscript>
 </head>
 <body>
@@ -30,19 +31,21 @@
   <main id="principal">
     <section class="hero-stage" aria-labelledby="hero-titulo">
       <div class="stage-note" aria-hidden="true"></div>
+      <canvas class="sound-field" aria-hidden="true"></canvas>
       <div class="stage-content shell">
         <p class="eyebrow">AlanGeovs · Identidad sonora</p>
-        <h1 id="hero-titulo">Que tu marca<br><em>suene a ti.</em></h1>
-        <p class="hero-promise">Compongo música electrónica exclusiva para que la experiencia de tu hotel, restaurante o tienda también se reconozca con los ojos cerrados.</p>
-        <p class="stage-price">10 canciones originales · Colección desde <strong>$19,000 MXN</strong></p>
-        <div class="stage-actions"><a class="button outline" href="#escucha">Escuchar mi giro <span aria-hidden="true">↓</span></a><a class="button primary" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20">Aparta con $4,900 MXN <span aria-hidden="true">↗</span></a></div>
+        <h1 id="hero-titulo" data-scroll-text>Que tu marca<br><em>suene a ti.</em></h1>
+        <p class="hero-promise">Haz que tus clientes reconozcan tu marca con los ojos cerrados. Compongo música electrónica exclusiva para tu negocio, sea un hotel, un restaurante, una tienda o un espacio que estás por inaugurar.</p>
+        <p class="stage-price">Una canción por <strong>$1,900 MXN</strong> o un disco de <strong>15 canciones</strong> hecho para tu marca.</p>
+        <div class="stage-actions"><a class="button outline" href="#escucha">Escuchar muestras <span aria-hidden="true">↓</span></a><a class="button primary" href="#preventa">Aparta tu disco · $4,900 MXN <span aria-hidden="true">↗</span></a></div>
       </div>
+      <button class="motion-toggle" type="button" hidden aria-label="Pausar animaciones" aria-pressed="false"><span aria-hidden="true"></span></button>
     </section>
     <section class="showcase" id="escucha" aria-labelledby="titulo">
       <div class="shell showroom">
         <div class="intro">
           <p class="eyebrow"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Producción por giro</p>
-          <h2 id="titulo">¿A qué suena<br><em>tu <span id="subject">hotel</span>?</em></h2>
+          <h2 id="titulo" data-scroll-text>¿A qué suena<br><em>tu <span id="subject">hotel</span>?</em></h2>
           <p class="situation" id="situation">Tu lobby tiene una luz, un aroma y una forma de recibir. Dale también una melodía propia que tus huéspedes puedan asociar con su llegada.</p>
         </div>
         <div class="listening-room" aria-label="Muestras por ambiente">
@@ -112,7 +115,7 @@
     <section class="benefits" id="porque" aria-labelledby="benefit-title">
       <div class="shell">
         <p class="eyebrow">Por qué tener música propia</p>
-        <h2 id="benefit-title">De fondo, pero <em>inconfundible.</em></h2>
+        <h2 id="benefit-title" data-scroll-text>De fondo, pero <em>inconfundible.</em></h2>
         <div class="benefit-grid">
           <article><h3>Una firma reconocible</h3><p data-benefit="0">Un mismo motivo puede recibir al huésped en el lobby y reaparecer en la terraza. Los dos espacios comparten una identidad.</p></article>
           <article><h3>El pulso de cada hora</h3><p data-benefit="1">Teclas suaves para el desayuno y más pulso al atardecer. La música sigue el ritmo de la estancia.</p></article>
@@ -121,11 +124,15 @@
       </div>
     </section>
     <section id="metodo" class="method" aria-labelledby="method-title"><div class="shell method-grid">
-      <div><p class="eyebrow">Cómo trabajamos</p><h2 id="method-title">Del espacio<br><em>al estudio.</em></h2><p class="method-intro">Tu equipo conoce el lugar. Yo traduzco esos detalles a decisiones musicales.</p></div>
+      <div><p class="eyebrow">Cómo lo hacemos</p><h2 id="method-title" data-scroll-text>Primero tu gente.<br><em>Después, la música.</em></h2>
+        <p class="method-intro">Una marca puede sonar distinta a las nueve de la mañana y al caer la tarde. Descubrimos qué debe unir esos momentos para que ambos se sientan tuyos.</p>
+        <p class="method-example"><strong>Imagínalo en un hotel</strong>Un motivo de tres notas recibe al huésped en piano eléctrico. En la terraza vuelve sobre un bajo cálido. Cambia la energía y se reconoce la melodía.</p>
+      </div>
       <ol class="steps">
-        <li><h3>Escuchamos tu espacio</h3><p>Revisamos quién entra, qué sucede en cada zona y cuándo debe cambiar la energía.</p></li>
-        <li><h3>Encuentras tu sonido</h3><p>Escuchas una primera dirección de ritmo, timbres y melodía. Acordamos la paleta antes de producir el set completo.</p></li>
-        <li><h3>Lo llevas a piso</h3><p>Recibes las diez piezas y su orden por momento del día. Tu equipo puede programarlas desde el primer turno.</p></li>
+        <li><h3>Entendemos a quién recibes</h3><p>Conversamos con tu equipo sobre tu público, la ubicación y el motivo de visita. Dibujamos el recorrido desde la entrada hasta la despedida.</p></li>
+        <li><h3>Leemos las señales del espacio</h3><p>Contrastamos horarios, afluencia y comentarios disponibles. Cuando hay datos, usamos IA para agrupar temas y revisamos contigo qué patrones reflejan lo que ocurre en el lugar.</p></li>
+        <li><h3>Componemos tu firma</h3><p>Convertimos esos hallazgos en decisiones de tempo, timbre y melodía. Escuchas un boceto en Ableton Live y eliges con nosotros qué debe identificar a tu marca.</p></li>
+        <li><h3>Probamos en contexto</h3><p>Escuchamos el boceto en la zona acordada, recogemos impresiones y ajustamos la mezcla. Entregamos los archivos finales y una pauta para que tu equipo sepa cuándo reproducirlos.</p></li>
       </ol>
     </div></section>
     <section class="booking" id="preventa" aria-labelledby="booking-title">
@@ -135,20 +142,30 @@
           <div class="sleeve-mark" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""><span>Identidad<br>sonora.</span></div>
         </div></div>
         <div class="booking-copy" id="coleccion">
-          <p class="eyebrow"><i aria-hidden="true"></i><span data-window>Agenda de producción · Enero 2027</span></p>
-          <h2 id="booking-title">Un set con el<br><em>nombre de tu marca.</em></h2>
-          <p class="book-body">Partimos de tus espacios, horarios y referencias para componer una colección de lounge, deep house y chill house. Esto es lo que recibe tu equipo.</p>
-          <ul class="delivery-list"><li>10 canciones originales en WAV y MP3.</li><li>Títulos para tu marca y guía por ambiente y horario.</li><li>Cesión y exclusividad acordadas por escrito.</li></ul>
-          <details><summary>Ver alcance de los derechos <span aria-hidden="true">+</span></summary><p>Definimos contigo los usos de la composición y la grabación, las sedes, el territorio y la vigencia antes de reservar.</p></details>
-          <p class="book-price">Apartado <strong>$4,900 MXN</strong> · Set desde <strong>$19,000 MXN</strong></p>
-          <p class="fine">El apartado se abona al total. Saldo del paquete base: $14,100 MXN.</p>
-          <a class="button aqua" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20"><span data-book>Consultar fecha de enero</span><span aria-hidden="true">↗</span></a>
-          <span class="contact-note" data-timing>Escríbenos por WhatsApp para acordar tu fecha de enero antes de pagar.</span>
+          <p class="eyebrow"><i aria-hidden="true"></i><span data-window>Preventa · Producción para enero de 2027</span></p>
+          <h2 id="booking-title" data-scroll-text>Tu música,<br><em>a tu nombre.</em></h2>
+          <p class="book-body">Empieza por una escena o dale una misma firma a todo el recorrido. Cada encargo se compone para tu marca y se entrega en WAV y MP3.</p>
+          <div class="purchase-grid">
+            <article class="purchase-option" id="cancion">
+              <h3>Una canción exclusiva</h3><p class="amount">$1,900 MXN</p>
+              <p>Una pieza instrumental para la bienvenida, una apertura o ese momento que quieres que tus clientes recuerden.</p>
+              <a class="button outline" data-order="cancion" href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20encargar%20una%20canci%C3%B3n%20exclusiva%20para%20mi%20negocio%20por%20%241%2C900%20MXN.%20Mi%20marca%20se%20llama%20">Encargar mi canción <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="purchase-option featured" id="disco">
+              <h3>Disco completo · 15 canciones</h3><p class="amount" data-total>Precio según el proyecto</p>
+              <p>Quince piezas que comparten un motivo musical, con títulos para tu marca y una guía por ambiente y horario.</p>
+              <div class="purchase-actions"><a class="button primary" data-order="apartado" href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20disco%20de%2015%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20marca%20se%20llama%20">Apartar con $4,900 MXN <span aria-hidden="true">↗</span></a><a class="secondary-action" data-order="disco" href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20cotizar%20el%20disco%20completo%20de%2015%20canciones%20exclusivas.%20Mi%20marca%20se%20llama%20">Solicitar el disco completo ↗</a></div>
+              <p class="fine" data-balance>El apartado se descuenta del total que acordemos por escrito.</p>
+            </article>
+          </div>
+          <p class="contact-note" data-timing>¿Quieres estrenarlo en enero? Confirma tu fecha de producción antes de apartar. Te atendemos por WhatsApp.</p>
+          <details><summary>Entrega, exclusividad y usos <span aria-hidden="true">+</span></summary><p>Componemos la música para tu negocio. Antes de reservar acordamos por escrito la cesión y exclusividad de la composición y la grabación, las sedes, los usos, el territorio y la vigencia.</p></details>
+          <p class="fine" data-legacy>También puedes solicitar la colección de 10 canciones desde $19,000 MXN.</p>
         </div>
       </div>
     </section>
     <section id="brief" class="brief" aria-labelledby="brief-title"><div class="shell brief-grid">
-      <div><p class="eyebrow">Otros giros</p><h2 id="brief-title">¿Qué espacio<br><em>tienes en mente?</em></h2><p>Una galería, un showroom, un club deportivo o una cadena de supermercados también pueden tener música propia. Cuéntame dónde se escucharía.</p></div>
+      <div><p class="eyebrow">Otros giros</p><h2 id="brief-title" data-scroll-text>¿Qué espacio<br><em>tienes en mente?</em></h2><p>Una galería, un showroom, un club deportivo o una cadena de supermercados también pueden tener música propia. Cuéntame dónde se escucharía.</p></div>
       <form id="brief-form" action="https://wa.me/525532097008" method="get">
         <label for="brief-name">Nombre del negocio</label><input id="brief-name" name="negocio" autocomplete="organization" placeholder="El nombre de tu espacio" maxlength="120" required>
         <label for="brief-type">Giro</label><input id="brief-type" name="giro" placeholder="Ej. galería de diseño" maxlength="100" required>

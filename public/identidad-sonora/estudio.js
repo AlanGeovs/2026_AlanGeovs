@@ -4,7 +4,8 @@ const panels = [...document.querySelectorAll('.scene')];
 const choices = [...document.querySelectorAll('[data-choice]')];
 const chooser = document.querySelector('.chooser');
 const status = document.getElementById('audio-status');
-const reserveLinks = document.querySelectorAll('[data-reserve]');
+const orderLinks = [...document.querySelectorAll('[data-order]')].filter(link => new URL(link.href).hostname === 'wa.me');
+const orderCopy = new Map(orderLinks.map(link => [link, new URL(link.href).searchParams.get('text').split(' Mi marca')[0]]));
 
 const benefitText = {
   hotel: Array.from(document.querySelectorAll('[data-benefit]'), item => item.textContent),
@@ -29,7 +30,7 @@ const benefitText = {
     'Tu equipo cuenta con una pauta por zona y horario, también en otras sucursales incluidas en el acuerdo.'
   ]
 };
-function selectRoom(key) {
+function selectRoom(key, userSelectedRoom = true) {
   const selected = panels.find(panel => panel.dataset.key === key);
   if (!selected) return;
   document.documentElement.dataset.sector = key;
@@ -48,10 +49,10 @@ function selectRoom(key) {
     choice.setAttribute('aria-selected', String(active));
     choice.tabIndex = active ? 0 : -1;
   }
-  for (const link of reserveLinks) {
+  for (const link of orderLinks) {
     const target = new URL(link.href);
-    target.searchParams.set('text', 'Hola Alan, quiero apartar un set de 10 canciones exclusivas con $4,900 MXN.' +
-      (link.closest('.stage-actions') ? ' Mi negocio se llama ' : ' Mi giro es ' + selected.dataset.subject + '. Mi negocio se llama '));
+    const context = userSelectedRoom ? ' Mi giro es ' + selected.dataset.subject + '.' : '';
+    target.searchParams.set('text', orderCopy.get(link) + context + ' Mi marca se llama ');
     link.href = target.toString();
   }
 }
@@ -130,7 +131,7 @@ function initialRoom() {
   const requested = location.hash.replace('#ambiente-', '');
   return panels.some(panel => panel.dataset.key === requested) ? requested : 'hotel';
 }
-selectRoom(initialRoom());
+selectRoom(initialRoom(), location.hash.startsWith('#ambiente-'));
 document.documentElement.classList.add('enhanced');
 window.addEventListener('hashchange', () => {
   if (location.hash.startsWith('#ambiente-')) selectRoom(initialRoom());
@@ -146,8 +147,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 if (Date.now() >= Date.parse('2027-02-01T00:00:00-06:00')) {
   document.querySelector('[data-window]').textContent = 'Agenda de producción';
   document.querySelector('[data-nav-window]').textContent = 'Reservar producción';
-  document.querySelector('[data-book]').textContent = 'Consultar disponibilidad';
-  document.querySelector('[data-timing]').textContent = 'Escríbenos por WhatsApp para acordar tu fecha antes de pagar.';
+  document.querySelector('[data-timing]').textContent = 'Escríbenos por WhatsApp para confirmar tu fecha de producción antes de reservar.';
 }
 
 const brief = document.getElementById('brief-form');
