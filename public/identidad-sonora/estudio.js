@@ -13,6 +13,16 @@ const benefitText = {
     'Percusión ligera durante la comida y un bajo más presente en la barra. Cada arreglo deja sitio a la conversación.',
     'Sala y barra reciben una secuencia común. El ambiente que diseñaste continúa cuando cambia el equipo de turno.'
   ],
+  spa: [
+    'Un tema tenue en recepción y una versión más lenta en cabina enlazan la bienvenida con el tratamiento.',
+    'Texturas largas y percusión espaciada permiten bajar la intensidad al pasar de la sala de espera a cabina.',
+    'La guía indica qué piezas usar en recepción, preparación y cierre para sostener el ambiente entre terapeutas.'
+  ],
+  mercado: [
+    'Un motivo breve puede reaparecer en acceso, degustación y cajas para dar unidad a superficies distintas.',
+    'La música puede pasar de un pulso ligero en pasillos a arreglos despejados durante degustaciones y anuncios.',
+    'Piso y cajas cuentan con una secuencia por franja. Las sucursales acordadas pueden compartir el criterio musical.'
+  ],
   tienda: [
     'Un motivo que vuelve entre colecciones puede convertirse en un detalle reconocible de tu marca al entrar.',
     'Un pulso ligero para explorar y transiciones suaves para los avisos en piso. La música se adapta al recorrido.',
@@ -40,8 +50,8 @@ function selectRoom(key) {
   }
   for (const link of reserveLinks) {
     const target = new URL(link.href);
-    target.searchParams.set('text', 'Hola Alan, quiero apartar un set de 10 canciones exclusivas para mi ' +
-      selected.dataset.subject + ' con $4,900 MXN. Mi negocio se llama ');
+    target.searchParams.set('text', 'Hola Alan, quiero apartar un set de 10 canciones exclusivas con $4,900 MXN.' +
+      (link.closest('.stage-actions') ? ' Mi negocio se llama ' : ' Mi giro es ' + selected.dataset.subject + '. Mi negocio se llama '));
     link.href = target.toString();
   }
 }
@@ -82,9 +92,11 @@ for (const panel of panels) {
     button.setAttribute('aria-label', text.textContent + ' ' + panel.dataset.name);
   }
   const progress = panel.querySelector('.play-progress i');
+  const waveform = panel.querySelector('.wave');
   function updateProgress() {
     const fraction = audio.duration > 0 ? audio.currentTime / audio.duration : 0;
     progress.style.transform = 'scaleX(' + Math.min(1, fraction) + ')';
+    waveform.style.setProperty('--played', Math.round(100 * Math.min(1, fraction)) + '%');
   }
   audio.addEventListener('timeupdate', updateProgress);
   audio.addEventListener('play', () => {
@@ -137,3 +149,24 @@ if (Date.now() >= Date.parse('2027-02-01T00:00:00-06:00')) {
   document.querySelector('[data-book]').textContent = 'Consultar disponibilidad';
   document.querySelector('[data-timing]').textContent = 'Escríbenos por WhatsApp para acordar tu fecha antes de pagar.';
 }
+
+const brief = document.getElementById('brief-form');
+brief.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = new FormData(brief);
+  const name = String(fields.get('negocio')).trim();
+  const sector = String(fields.get('giro')).trim();
+  if (!name || !sector) {
+    const input = document.getElementById(!name ? 'brief-name' : 'brief-type');
+    input.value = '';
+    input.reportValidity();
+    return;
+  }
+  const moment = String(fields.get('momento')).trim();
+  let message = 'Hola Alan, me interesa música original para ' + name + '. Nuestro giro es ' + sector + '.';
+  if (moment) message += ' Queremos musicalizar este momento: ' + moment + '.';
+  message += ' ¿Podemos revisar una dirección musical y las fechas disponibles?';
+  const destination = new URL(brief.action);
+  destination.searchParams.set('text', message);
+  window.location.assign(destination.href);
+});
