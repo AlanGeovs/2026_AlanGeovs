@@ -11,81 +11,97 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="AlanGeovs">
-  <meta property="og:title" content="Tu marca, hecha música. | AlanGeovs">
+  <meta property="og:title" content="¿A qué suena tu marca? | AlanGeovs">
   <meta property="og:description" content="Diez canciones exclusivas para tu espacio. Aparta con $4,900 MXN. Colección desde $19,000 MXN.">
   <meta property="og:url" content="https://alangeovs.com/identidad-sonora/">
-  <meta property="og:image" content="https://alangeovs.com/identidad-sonora/portada.webp">
-  <meta property="og:image:alt" content="Vinilo de identidad sonora en un hotel boutique.">
+  <meta property="og:image" content="https://alangeovs.com/identidad-sonora/coleccion-social.jpg">
+  <meta property="og:image:alt" content="AlanGeovs. Música electrónica exclusiva para tu hotel, restaurante o tienda.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./estudio.css?v=coleccion-02">
-  <script src="./estudio.js?v=coleccion-02" defer></script>
+  <link rel="stylesheet" href="./estudio.css?v=espacio-04">
+  <script src="./estudio.js?v=espacio-04" defer></script>
 </head>
 <body>
   <a class="skip" href="#principal">Ir al contenido</a>
-  <header class="site-header">
-    <div class="shell header-row">
-      <a class="brand" href="/" aria-label="AlanGeovs, inicio"><img src="/assets/logo.svg" width="1137" height="270" alt="AlanGeovs"></a>
-      <nav aria-label="Navegación principal"><a href="#escucha">Escuchar</a><a class="nav-reserve" href="#preventa"><b data-nav-window>Preventa enero</b> <span aria-hidden="true">↗</span></a></nav>
-    </div>
-  </header>
+  <header class="site-header"><div class="shell header-row">
+    <a class="brand" href="/" aria-label="AlanGeovs, inicio"><img src="/assets/logo-navy.svg" width="1137" height="270" alt="AlanGeovs"></a>
+    <a class="nav-offer" href="#preventa"><i aria-hidden="true"></i><span data-nav-window>Preventa · Enero 2027</span><span aria-hidden="true">↘</span></a>
+  </div></header>
   <main id="principal">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <p class="kicker"><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Música exclusiva por encargo</p>
-          <h1 id="titulo">Tu marca,<br><em>hecha música.</em></h1>
-          <p class="lede">Diez canciones instrumentales de lounge, deep house y chill house, compuestas exclusivamente para tu hotel, restaurante o tienda.</p>
-          <div class="hero-actions">
-            <a class="button primary" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20">Aparta tu set · $4,900 MXN <span aria-hidden="true">↗</span></a>
-            <a class="listen-link" href="#escucha"><span aria-hidden="true">▷</span> Escuchar muestras</a>
+    <section class="showcase" aria-labelledby="titulo">
+      <div class="shell showroom">
+        <div class="intro">
+          <p class="eyebrow">Música exclusiva por encargo</p>
+          <div class="chooser" aria-label="Elige tu tipo de negocio">
+          <a href="#ambiente-hotel" data-choice="hotel">Hotel</a>
+          <a href="#ambiente-restaurante" data-choice="restaurante">Restaurante</a>
+          <a href="#ambiente-tienda" data-choice="tienda">Tienda</a>
           </div>
-          <p class="terms">Colección desde <strong>$19,000 MXN</strong>. El apartado se abona al total.</p>
+          <h1 id="titulo">¿A qué suena<br><em>tu <span id="subject">hotel</span>?</em></h1>
+          <p class="situation" id="situation">Tu lobby tiene una luz, un aroma y una forma de recibir. Dale también una melodía propia que tus huéspedes puedan asociar con su llegada.</p>
         </div>
-        <div class="cover-block">
-          <div class="cover">
-            <picture>
-              <source media="(max-width: 650px)" srcset="./portada-movil.webp 690w, ./portada.webp 1404w" sizes="100vw">
-              <img src="./portada.webp" width="1404" height="936" fetchpriority="high" alt="Funda y disco de vinilo junto a la luz cálida de un hotel boutique.">
-            </picture>
-            <div class="sleeve-mark" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""><span>Identidad<br>sonora.</span></div>
-          </div>
-          <div class="cover-caption"><span class="dot" aria-hidden="true"></span><strong data-season>Preventa abierta</strong><span class="caption-rule"></span><span data-edition>Entregas · Enero 2027</span></div>
+        <div class="listening-room" id="escucha" aria-label="Muestras por ambiente">
+          <article class="scene" id="ambiente-hotel" data-key="hotel" data-subject="hotel" data-copy="Tu lobby tiene una luz, un aroma y una forma de recibir. Dale también una melodía propia que tus huéspedes puedan asociar con su llegada." data-name="Llegada al patio">
+            <div class="scene-photo"><picture><source media="(min-width: 761px)" srcset="./lounge.webp"><img src="./hotel.webp" width="680" height="750" fetchpriority="high" alt="Lobby de un hotel boutique con sillones de terciopelo y luz cálida."></picture><span class="photo-sign" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""></span></div>
+            <div class="play-progress" aria-hidden="true"><i></i></div>
+            <div class="scene-player">
+              <div class="track-name"><p>Hotel <span>/</span> Lounge</p><h2>Llegada al patio</h2></div>
+              <button class="play" type="button" aria-label="Escuchar Llegada al patio" aria-pressed="false" hidden><span class="play-ico" aria-hidden="true"></span><span class="play-text">Escuchar</span></button>
+              <audio controls preload="none" src="./patio.mp3" aria-label="Escuchar Llegada al patio"></audio>
+            </div>
+          </article>
+          <article class="scene" id="ambiente-restaurante" data-key="restaurante" data-subject="restaurante" data-copy="La cena cambia de ritmo entre el primer plato y la última copa. Una música compuesta para tu sala puede seguir ese ritmo y dejar espacio para conversar." data-name="Mesa al anochecer">
+            <div class="scene-photo"><img src="./restaurante.webp" width="680" height="750" loading="lazy" decoding="async" alt="Mesas iluminadas con velas en un restaurante al anochecer."><span class="photo-sign" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""></span></div>
+            <div class="play-progress" aria-hidden="true"><i></i></div>
+            <div class="scene-player">
+              <div class="track-name"><p>Restaurante <span>/</span> Deep house</p><h2>Mesa al anochecer</h2></div>
+              <button class="play" type="button" aria-label="Escuchar Mesa al anochecer" aria-pressed="false" hidden><span class="play-ico" aria-hidden="true"></span><span class="play-text">Escuchar</span></button>
+              <audio controls preload="none" src="./mesa.mp3" aria-label="Escuchar Mesa al anochecer"></audio>
+            </div>
+          </article>
+          <article class="scene" id="ambiente-tienda" data-key="tienda" data-subject="tienda" data-copy="El escaparate despierta curiosidad. Dentro, un motivo musical propio puede acompañar el recorrido y volver a escucharse en cada sucursal." data-name="Recorrido de luz">
+            <div class="scene-photo"><img src="./tienda.webp" width="680" height="750" loading="lazy" decoding="async" alt="Interior de una boutique con prendas de lino, un espejo y un probador de arco."><span class="photo-sign" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""></span></div>
+            <div class="play-progress" aria-hidden="true"><i></i></div>
+            <div class="scene-player">
+              <div class="track-name"><p>Tienda <span>/</span> Chill house</p><h2>Recorrido de luz</h2></div>
+              <button class="play" type="button" aria-label="Escuchar Recorrido de luz" aria-pressed="false" hidden><span class="play-ico" aria-hidden="true"></span><span class="play-text">Escuchar</span></button>
+              <audio controls preload="none" src="./recorrido.mp3" aria-label="Escuchar Recorrido de luz"></audio>
+            </div>
+          </article>
+        </div>
+        <div class="hero-offer">
+          <p><strong>10 canciones solo para tu marca.</strong><br>Set desde $19,000 MXN.</p>
+          <a class="button primary" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20">Aparta con $4,900 MXN <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <p id="audio-status" class="sr" aria-live="polite"></p>
     </section>
-    <section class="listen-section" id="escucha" aria-labelledby="listen-title">
+    <section class="benefits" aria-labelledby="benefit-title">
       <div class="shell">
-        <div class="section-heading"><div><p class="kicker">Sala de escucha</p><h2 id="listen-title">Escucha tu <em>espacio.</em></h2></div><p>Tres bocetos de estudio. Elige un ambiente y escucha cómo cambia el pulso.</p></div>
-        <div class="scenes">
-          <article class="scene" data-name="Llegada al patio">
-            <div class="scene-cover"><img src="./hotel.webp" loading="lazy" decoding="async" width="680" height="750" alt="Lobby de hotel con sillones y luz de tarde."><div class="scene-title"><p>Lounge</p><h3>Hotel</h3></div><button type="button" class="play" aria-label="Reproducir Llegada al patio" aria-pressed="false" hidden><span class="play-icon" aria-hidden="true"></span></button></div>
-            <div class="scene-foot"><strong>Llegada al patio</strong><span>92 BPM</span></div>
-            <p class="scene-note">Teclas cálidas para recibir a tus huéspedes.</p><audio controls preload="none" src="./patio.mp3" aria-label="Muestra de hotel, Llegada al patio"></audio>
-          </article>
-          <article class="scene" data-name="Mesa al anochecer">
-            <div class="scene-cover"><img src="./restaurante.webp" loading="lazy" decoding="async" width="680" height="750" alt="Mesas a la luz de las velas en un restaurante al anochecer."><div class="scene-title"><p>Deep house</p><h3>Restaurante</h3></div><button type="button" class="play" aria-label="Reproducir Mesa al anochecer" aria-pressed="false" hidden><span class="play-icon" aria-hidden="true"></span></button></div>
-            <div class="scene-foot"><strong>Mesa al anochecer</strong><span>111 BPM</span></div>
-            <p class="scene-note">Un bajo suave para pasar de la cena a la barra.</p><audio controls preload="none" src="./mesa.mp3" aria-label="Muestra de restaurante, Mesa al anochecer"></audio>
-          </article>
-          <article class="scene" data-name="Recorrido de luz">
-            <div class="scene-cover"><img src="./tienda.webp" loading="lazy" decoding="async" width="680" height="750" alt="Tienda de diseño con prendas de lino y un probador de arco."><div class="scene-title"><p>Chill house</p><h3>Tienda</h3></div><button type="button" class="play" aria-label="Reproducir Recorrido de luz" aria-pressed="false" hidden><span class="play-icon" aria-hidden="true"></span></button></div>
-            <div class="scene-foot"><strong>Recorrido de luz</strong><span>105 BPM</span></div>
-            <p class="scene-note">Un motivo ligero que acompaña el recorrido.</p><audio controls preload="none" src="./recorrido.mp3" aria-label="Muestra de tienda, Recorrido de luz"></audio>
-          </article>
+        <p class="eyebrow">Por qué tener música propia</p>
+        <h2 id="benefit-title">De fondo, pero <em>inconfundible.</em></h2>
+        <div class="benefit-grid">
+          <article><h3>Una firma reconocible</h3><p data-benefit="0">Un mismo motivo puede recibir al huésped en el lobby y reaparecer en la terraza. Los dos espacios comparten una identidad.</p></article>
+          <article><h3>El pulso de cada hora</h3><p data-benefit="1">Teclas suaves para el desayuno y más pulso al atardecer. La música sigue el ritmo de la estancia.</p></article>
+          <article><h3>Continuidad entre turnos</h3><p data-benefit="2">Recepción y alimentos y bebidas trabajan con la misma guía. Cada turno sabe qué reproducir y en qué zona.</p></article>
         </div>
-        <p id="audio-status" class="sr" aria-live="polite"></p>
       </div>
     </section>
     <section class="booking" id="preventa" aria-labelledby="booking-title">
       <div class="shell booking-grid">
-        <div><p class="kicker"><span class="dot" aria-hidden="true"></span><span data-window>Preventa · Enero 2027</span></p>
-          <h2 id="booking-title">Diez canciones.<br><em>Solo para ti.</em></h2>
-          <p class="booking-text">Del primer acorde al último track, componemos para tu espacio. Recibes las diez piezas en WAV y MP3, con títulos a nombre de tu marca y una guía para programarlas.</p>
-          <details><summary>¿Qué incluye la exclusividad?</summary><p>Antes del apartado, acordamos por escrito la cesión de derechos de la música y la grabación, los usos autorizados, las sedes, el territorio y la vigencia.</p></details>
-        </div>
-        <div class="offer"><p class="mini">Apartado para producción</p><p class="big-price">$4,900 <span>MXN</span></p><p class="offer-total">Set completo desde <strong>$19,000 MXN</strong>.<br>Saldo del paquete base: $14,100 MXN.</p>
-          <a class="button primary" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20">Apartar por WhatsApp <span aria-hidden="true">↗</span></a>
-          <p class="offer-note" data-delivery>Escríbenos para confirmar tu fecha de enero antes del pago.</p>
+        <div class="cover-block"><div class="cover">
+          <picture><source media="(max-width: 760px)" srcset="./portada-movil.webp"><img src="./portada.webp" width="1404" height="936" loading="lazy" decoding="async" alt="Disco de vinilo ilustrativo de una colección musical por encargo."></picture>
+          <div class="sleeve-mark" aria-hidden="true"><img src="/assets/symbol.svg" width="100" height="100" alt=""><span>Identidad<br>sonora.</span></div>
+        </div></div>
+        <div class="booking-copy" id="coleccion">
+          <p class="eyebrow"><i aria-hidden="true"></i><span data-window>Agenda de producción · Enero 2027</span></p>
+          <h2 id="booking-title">Un set con el<br><em>nombre de tu marca.</em></h2>
+          <p class="book-body">Partimos de tus espacios, horarios y referencias para componer una colección de lounge, deep house y chill house. Esto es lo que recibe tu equipo.</p>
+          <ul class="delivery-list"><li>10 canciones originales en WAV y MP3.</li><li>Títulos para tu marca y guía por ambiente y horario.</li><li>Cesión y exclusividad acordadas por escrito.</li></ul>
+          <details><summary>Ver alcance de los derechos <span aria-hidden="true">+</span></summary><p>Definimos contigo los usos de la composición y la grabación, las sedes, el territorio y la vigencia antes de reservar.</p></details>
+          <p class="book-price">Apartado <strong>$4,900 MXN</strong> · Set desde <strong>$19,000 MXN</strong></p>
+          <p class="fine">El apartado se abona al total. Saldo del paquete base: $14,100 MXN.</p>
+          <a class="button aqua" data-reserve href="https://wa.me/525532097008?text=Hola%20Alan%2C%20quiero%20apartar%20mi%20set%20de%2010%20canciones%20exclusivas%20con%20%244%2C900%20MXN.%20Mi%20negocio%20es%20"><span data-book>Consultar fecha de enero</span><span aria-hidden="true">↗</span></a>
+          <span class="contact-note" data-timing>Escríbenos por WhatsApp para acordar tu fecha de enero antes de pagar.</span>
         </div>
       </div>
     </section>
